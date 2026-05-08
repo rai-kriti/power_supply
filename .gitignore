@@ -1,0 +1,7 @@
+uploads/
+vendor/
+keys.php
+
+# Data dumps contain sensitive user info — do not commit
+users.sql
+feedbacks.sql
